@@ -1,4 +1,4 @@
-MWTMA website - Moroccan Water Technology & Membrane Association
+MWTMS website - Moroccan Water Technology & Membrane Society
 Bilingual EN / FR / AR, one self-contained file: index.html
 
 OPTION A - Free public link with GitHub Pages (about 5 minutes)
